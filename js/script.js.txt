@@ -1,0 +1,43 @@
+// Quantex Solutions Website JavaScript
+
+
+// Smooth scrolling for internal links
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+
+    link.addEventListener("click", function(e){
+
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute("href"))
+        .scrollIntoView({
+
+            behavior:"smooth"
+
+        });
+
+    });
+
+});
+
+
+
+
+// Simple welcome message in browser console
+
+console.log(
+"Welcome to Quantex Solutions - Quantity Surveying & Cost Consultancy"
+);
+
+
+
+
+// Mobile menu function
+
+function toggleMenu(){
+
+    const menu = document.querySelector("nav ul");
+
+    menu.classList.toggle("active");
+
+}

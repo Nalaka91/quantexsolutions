@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quantex Solutions | Quantity Surveying & Cost Consultancy</title>
+
+    <meta name="description" content="Quantex Solutions provides professional Quantity Surveying services, BOQ preparation, Engineering Estimates, Cost Planning and Construction Cost Consultancy across Sri Lanka.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+
+<body>
+
+<!-- Header -->
+<header>
+
+    <div class="logo">
+        <h1>Quantex Solutions</h1>
+        <p>Quantity Surveying & Cost Consultancy</p>
+    </div>
+
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h2>
+            Professional Quantity Surveying 
+            & Construction Cost Solutions
+        </h2>
+
+
+        <p>
+            Accurate BOQs, Engineering Estimates and Cost Management 
+            solutions for residential, commercial and mixed-use developments.
+        </p>
+
+
+        <a href="contact.html" class="btn">
+            Request a Quotation
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- About Preview -->
+
+<section class="about-home">
+
+    <h2>Welcome to Quantex Solutions</h2>
+
+
+    <p>
+        Quantex Solutions is a professional Quantity Surveying and
+        Construction Cost Consultancy providing reliable and accurate
+        cost solutions for construction projects throughout Sri Lanka.
+    </p>
+
+
+    <p>
+        We help homeowners, contractors, architects, engineers and
+        developers control project costs through professional BOQs,
+        engineering estimates and quantity surveying services.
+    </p>
+
+
+</section>
+
+
+
+
+<!-- Services -->
+
+<section class="services-home">
+
+<h2>Our Services</h2>
+
+
+<div class="service-container">
+
+
+<div class="service-card">
+
+<i class="fa-solid fa-file-invoice-dollar"></i>
+
+<h3>BOQ Preparation</h3>
+
+<p>
+Detailed Bills of Quantities prepared according to drawings and specifications.
+</p>
+
+</div>
+
+
+
+<div class="service-card">
+
+<i class="fa-solid fa-calculator"></i>
+
+<h3>Engineering Estimates</h3>
+
+<p>
+Accurate construction cost estimates for residential and commercial projects.
+</p>
+
+</div>
+
+
+
+<div class="service-card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h3>Cost Management</h3>
+
+<p>
+Professional cost planning and budget control solutions.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- Why Choose Us -->
+
+<section class="why-us">
+
+<h2>Why Choose Quantex Solutions?</h2>
+
+
+<div class="features">
+
+
+<div>
+<i class="fa-solid fa-circle-check"></i>
+<p>Accurate Quantity Measurements</p>
+</div>
+
+
+<div>
+<i class="fa-solid fa-circle-check"></i>
+<p>Professional QS Experience</p>
+</div>
+
+
+<div>
+<i class="fa-solid fa-circle-check"></i>
+<p>Reliable Cost Estimates</p>
+</div>
+
+
+<div>
+<i class="fa-solid fa-circle-check"></i>
+<p>Islandwide Service</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- Projects Preview -->
+
+<section class="projects-home">
+
+<h2>Recent Projects</h2>
+
+
+<p>
+Residential buildings, commercial developments and construction
+cost consultancy projects.
+</p>
+
+
+<a href="projects.html" class="btn">
+View Projects
+</a>
+
+
+</section>
+
+
+
+
+
+
+<!-- Contact CTA -->
+
+<section class="contact-banner">
+
+<h2>
+Planning Your Construction Project?
+</h2>
+
+
+<p>
+Contact Quantex Solutions for professional cost advice.
+</p>
+
+
+<a href="contact.html" class="btn">
+Contact Us
+</a>
+
+
+</section>
+
+
+
+
+
+
+<!-- Footer -->
+
+<footer>
+
+
+<h3>Quantex Solutions</h3>
+
+
+<p>
+Quantity Surveying & Construction Cost Consultancy
+</p>
+
+
+<p>
+📱 WhatsApp: +94 71 081 4781
+</p>
+
+
+<p>
+📧 Email: quantexsolutions.qs@gmail.com
+</p>
+
+
+<p>
+📍 Islandwide Service - Sri Lanka
+</p>
+
+
+
+<div class="social">
+
+
+<a href="#">
+<i class="fab fa-facebook"></i>
+</a>
+
+
+</div>
+
+
+<p>
+© 2026 Quantex Solutions. All Rights Reserved.
+</p>
+
+
+</footer>
+
+
+
+
+
+
+<!-- WhatsApp Floating Button -->
+
+<a href="https://wa.me/94710814781" class="whatsapp">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
